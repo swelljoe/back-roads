@@ -96,7 +96,7 @@
     "node-geocoder": "^3.22.0",
     "node-us-cities": "^1.0.0",
     "node-uuid": "^1.4.7",
-    "nodemailer": "^6.3.0",
+    "nodemailer": "^9.0.1",
     "nodemailer-markdown": "^1.0.3",
     "nodemailer-smtp-transport": "^2.7.4",
     "normalize-url": "^4.5.0",
